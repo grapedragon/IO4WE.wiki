@@ -1,2 +1,2 @@
 Current To Do:  
-Play Game 
+Play Game HTML Pages
