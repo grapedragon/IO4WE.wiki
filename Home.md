@@ -1,7 +1,5 @@
-Welcome to the IO4WE wiki!  
-
-Hi there group mates.
-
+# Welcome to the IO4WE wiki!  
+## Current To Do:  
 HTML pages needed:   
 My Profile  
 Who's online  
@@ -11,9 +9,4 @@ Home
 
 ***
 
-My Profile Amy 
-Who’s online Alex
-Play Game Ian 
-Check Score Alex  
-Logout  login sign-up Bre
-Home Bre
+For your assigned work see the page with your name on it on the side bar. 
