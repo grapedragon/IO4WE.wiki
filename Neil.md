@@ -1,7 +1,7 @@
 Current To Do:  
 Play Game HTML Pages
 
-body>
+<body>
 <div id="header">
 <h1><center>Play Game<center></h1>
 </div>
