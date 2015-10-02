@@ -16,13 +16,23 @@
 * assigned usernames
 
 ###DataBase
-*create Database
+* create Database
 1. tables Student Admin game and course
-*link database to login (student/admin)
-*link database to game results
+* link database to login (student/admin)
+* link database to game results
 
 ## Things we Want
-* auto -assign buttons (admin)
+* auto-assign buttons (admin)
 * additional Admin permissions
 1. any admin can make Admin accounts
-*
+* theme/design/icons for nave bar
+* avatars
+*assigned usernames (animals/colors)
+*additional login params for students
+1. Dob, gender year attending
+2. email confirmation
+*reset accounts| add account (admin)
+*toggle b/w internal course or course
+*leader boards for inactive courses
+* how to : admin
+*Auto confess? 0 points
